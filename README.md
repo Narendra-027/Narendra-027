@@ -2,7 +2,7 @@
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=narendra-027&label=Profile%20views&color=0e75b6&style=flat" alt="narendra-027" /> </p> -->
 **Always learning, improving, and ADAPTING**
 
-* `[Dec 2020 - Apr 2024]` B.Tech in Mechanical Engineering from Indian Institute of Technology (IIT).
+* `[Dec 2020 - Apr 2024]` B.Tech in Mechanical Engineering from Indian Institute of Technology (IIT), Jodhpur.
 * `[Aug 2024 - Sep 2024]` Worked at HPCL Rajasthan Refinery Limited (HRRL) as graduate engineer trainee.
 * `[Nov 2024 - Present]` Working as a Software and Mechatronics Engineer at DG Takano in Osaka Japan.
 
