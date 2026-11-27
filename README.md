@@ -2,8 +2,9 @@
 <!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=narendra-027&label=Profile%20views&color=0e75b6&style=flat" alt="narendra-027" /> </p> -->
 **Always learning, improving, and ADAPTING**
 
-* Graduated from Indian Institute of Technology (IIT), Jodhpur in April, 2024.
-* Working as a Software and Mechatronics Engineer at DG Takano in Osaka Japan since August, 2024.
+* `[Dec 2020 - Apr 2024]` Graduated from Indian Institute of Technology (IIT), Jodhpur in April, 2024.
+* `[Aug 2024 - Sep 2024]` Worked at HPCL Rajasthan Refinery Limited (HRRL) as graduate engineer trainee.
+* `[Nov 2024 - Present]` Working as a Software and Mechatronics Engineer at DG Takano in Osaka Japan since August, 2024.
 
 AI assisted development is fast and efficient but I secretly miss the pre AI era, writing every line of code by myself and debugging with the help from nerdy developers on Stack Overflow
 
